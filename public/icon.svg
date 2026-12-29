@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#2F5D8C"/>
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="#244A70" opacity="0.35"/>
+  <!-- Open scripture book with gentle light arc -->
+  <path d="M128 164C128 150.745 138.745 140 152 140H236C247.046 140 256 148.954 256 160V364C256 352.954 247.046 344 236 344H152C138.745 344 128 333.255 128 320V164Z" fill="#F7F6F2"/>
+  <path d="M384 164C384 150.745 373.255 140 360 140H276C264.954 140 256 148.954 256 160V364C256 352.954 264.954 344 276 344H360C373.255 344 384 333.255 384 320V164Z" fill="#FFFFFF"/>
+  <path d="M164 196H224M164 232H224M164 268H206" stroke="#2F5D8C" stroke-width="14" stroke-linecap="round"/>
+  <path d="M288 196H348M288 232H348M288 268H332" stroke="#1F6E65" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="256" cy="396" r="14" fill="#9BD1C8"/>
+</svg>

@@ -1,0 +1,78 @@
+import type { Topic } from '../types/ministry';
+
+export const TOPICS: Topic[] = [
+  {
+    id: 'family',
+    name: '家庭',
+    subtitle: '夫妻相處、親子溝通與家的溫暖',
+    listenerQuestion: '如何讓家人之間更有愛、少一點爭吵？',
+    iconName: 'Home',
+    accentClass: 'topic-tone-amber',
+    badgeClass: 'topic-badge-amber',
+  },
+  {
+    id: 'health',
+    name: '健康',
+    subtitle: '面對病痛、照顧身心與康復希望',
+    listenerQuestion: '生病或身體不舒服時，從哪裡得到安慰？',
+    iconName: 'HeartPulse',
+    accentClass: 'topic-tone-rose',
+    badgeClass: 'topic-badge-rose',
+  },
+  {
+    id: 'money',
+    name: '金錢',
+    subtitle: '經濟壓力、務實規劃與知足安心',
+    listenerQuestion: '物價上漲、生活壓力大，怎麼讓心踏實？',
+    iconName: 'Wallet',
+    accentClass: 'topic-tone-olive',
+    badgeClass: 'topic-badge-olive',
+  },
+  {
+    id: 'death',
+    name: '死亡與失落',
+    subtitle: '失去親友的安慰與重逢的希望',
+    listenerQuestion: '思念去世的親人時，聖經帶來什麼希望？',
+    iconName: 'Flower2',
+    accentClass: 'topic-tone-plum',
+    badgeClass: 'topic-badge-plum',
+  },
+  {
+    id: 'politics',
+    name: '政治與和平',
+    subtitle: '世界局勢、公正治理與真正平安',
+    listenerQuestion: '世界動盪不安，真的會有長久和平嗎？',
+    iconName: 'Globe',
+    accentClass: 'topic-tone-indigo',
+    badgeClass: 'topic-badge-indigo',
+  },
+  {
+    id: 'friendship',
+    name: '交朋友',
+    subtitle: '真心友誼、慎選益友與互相扶持',
+    listenerQuestion: '怎樣找到真誠可信賴的好朋友？',
+    iconName: 'Users',
+    accentClass: 'topic-tone-teal',
+    badgeClass: 'topic-badge-teal',
+  },
+  {
+    id: 'anxiety',
+    name: '焦慮與壓力',
+    subtitle: '放下擔憂、找回平靜與內心力量',
+    listenerQuestion: '壓力大到睡不好時，怎麼讓內心安靜下來？',
+    iconName: 'CloudSun',
+    accentClass: 'topic-tone-sky',
+    badgeClass: 'topic-badge-sky',
+  },
+  {
+    id: 'future',
+    name: '未來與希望',
+    subtitle: '人生方向、安居樂業與正向盼望',
+    listenerQuestion: '對未來感到迷惘時，有什麼可靠的盼望？',
+    iconName: 'Sunrise',
+    accentClass: 'topic-tone-terracotta',
+    badgeClass: 'topic-badge-terracotta',
+  },
+];
+
+export const TOPIC_BY_ID = new Map(TOPICS.map((t) => [t.id, t]));

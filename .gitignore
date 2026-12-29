@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Production build
+dist/
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+.DS_Store
+.env
+.env.*.local
